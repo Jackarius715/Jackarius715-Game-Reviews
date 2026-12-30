@@ -24,6 +24,150 @@
     "logo": "placeholder.png.jpg"
   },
   {
+    "title": "Test 3",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
+    "title": "Test 4",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
+    "title": "Test 5",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
+    "title": "Test 6",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
+    "title": "Test 7",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
+    "title": "Test 8",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
+    "title": "Test 9",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
+    "title": "Test 10",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
+    "title": "Test 11",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
+    "title": "Test 12",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
+    "title": "Test 13",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
+    "title": "Test 14",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
+    "title": "Test 15",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
+    "title": "Test 16",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
+    "title": "Test 17",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
+    "title": "Test 18",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
+    "title": "Test 19",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
+    "title": "Test 20",
+    "score": 6,
+    "genre": ["Indie"],
+    "platform": "PC",
+    "release": 2024,
+    "logo": "placeholder.png.jpg"
+  },
+  {
     "title": "Pokémon Pokopia",
     "score": 9,
     "genre": ["Simulation"],
@@ -40,4 +184,3 @@
     "logo": "placeholder.png.jpg"
   }
 ]
-
