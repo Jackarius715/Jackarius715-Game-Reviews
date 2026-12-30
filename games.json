@@ -13,7 +13,7 @@
     "genre": ["Platformer"],
     "platform": "Switch",
     "release": 2018,
-    "logo": "images/celeste.png"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 2",
@@ -21,7 +21,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 3",
@@ -29,7 +29,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 4",
@@ -37,7 +37,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 5",
@@ -45,7 +45,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 6",
@@ -53,7 +53,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 7",
@@ -61,7 +61,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 8",
@@ -69,7 +69,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 9",
@@ -77,7 +77,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 10",
@@ -85,7 +85,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 11",
@@ -93,7 +93,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 12",
@@ -101,7 +101,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 13",
@@ -109,7 +109,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 14",
@@ -117,7 +117,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 15",
@@ -125,7 +125,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 16",
@@ -133,7 +133,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 17",
@@ -141,7 +141,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 18",
@@ -149,7 +149,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 19",
@@ -157,7 +157,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Test 20",
@@ -165,7 +165,7 @@
     "genre": ["Indie"],
     "platform": "PC",
     "release": 2024,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Pokémon Pokopia",
@@ -173,7 +173,7 @@
     "genre": ["Simulation"],
     "platform": "Switch 2",
     "release": 2026,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   },
   {
     "title": "Valor Mortis",
@@ -181,6 +181,6 @@
     "genre": ["Soulslike"],
     "platform": "XBOX Series X",
     "release": 2026,
-    "logo": "placeholder.png.jpg"
+    "logo": "Placeholder.png.jpg"
   }
 ]
